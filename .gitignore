@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.env
+qdrant_db/
+chroma_db/
+uploads/
+*.log
+.vscode/
+.idea/
+*.pdf
+# Temporary test files
+verify_fix.py
+inspect_qdrant.py
+repro_error.py
+files.txt
+test_out.txt
